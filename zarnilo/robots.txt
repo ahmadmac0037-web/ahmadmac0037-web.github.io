@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahmadmac0037-web.github.io/zarnilo/sitemap.xml
