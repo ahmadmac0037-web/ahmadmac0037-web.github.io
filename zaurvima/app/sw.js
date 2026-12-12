@@ -22,8 +22,8 @@
  */
 'use strict';
 
-var BUILD_ID = '5a2c2040f052';
-var PRECACHE_JSON = '["./","./offline.html","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png","./expo/static/js/web/index-3aeb02dbe1c70c316e3ff8e02de21150.js","./favicon.ico"]';
+var BUILD_ID = 'b87b85ca4c4f';
+var PRECACHE_JSON = '["./","./offline.html","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png","./expo/static/js/web/index-3652a6eab981c7f4440b63d0ac643a85.js","./favicon.ico"]';
 
 var SHELL_CACHE = 'zaurvima-shell-' + BUILD_ID;
 var RUNTIME_CACHE = 'zaurvima-runtime-' + BUILD_ID;
@@ -113,7 +113,7 @@ function isCacheableStatic(url) {
    * the cache name. Everything else same-origin (any future /api/
    * route, auth callbacks, webhooks) is NOT cached. */
   var path = url.pathname;
-  if (path.indexOf('/_expo/') !== -1) return true;
+  if (path.indexOf('/expo/') !== -1) return true;
   if (path.indexOf('/expo/static/') !== -1) return true;
   if (path.indexOf('/assets/') !== -1) return true;
   if (path.indexOf('/icons/') !== -1) return true;
