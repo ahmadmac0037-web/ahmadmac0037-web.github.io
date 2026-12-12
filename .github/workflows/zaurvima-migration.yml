@@ -1,0 +1,109 @@
+name: Zaurvima migration (one-off)
+on:
+  push:
+    paths:
+      - ".github/workflows/zaurvima-migration.yml"
+permissions:
+  contents: write
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy zarnilo to zaurvima, rebrand, redirect old paths
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, shutil
+          src = pathlib.Path('zarnilo')
+          dst = pathlib.Path('zaurvima')
+          assert src.is_dir(), 'zarnilo/ missing'
+          assert not dst.exists(), 'zaurvima/ already exists - refusing to overwrite'
+          FULL = [('ZARNILO','ZAURVIMA'), ('Zarnilo','Zaurvima'), ('zarnilo','zaurvima')]
+          # App JS bundles: rebrand visible text + URL paths only, so storage keys,
+          # deep-link scheme and any backend identifiers keep working (same data).
+          BUNDLE = [('ZARNILO','ZAURVIMA'), ('Zarnilo','Zaurvima'), ('/zarnilo/','/zaurvima/')]
+          def apply(text, pairs):
+              for a, b in pairs:
+                  text = text.replace(a, b)
+              return text
+          shutil.copytree(src, dst)
+          # Rename files/dirs whose names carry the old brand (deepest first)
+          for p in sorted(dst.rglob('*'), key=lambda p: len(p.parts), reverse=True):
+              if 'zarnilo' in p.name or 'Zarnilo' in p.name:
+                  p.rename(p.with_name(apply(p.name, FULL)))
+          BIN = {'.png','.jpg','.jpeg','.gif','.webp','.ico','.woff','.woff2','.ttf','.otf','.mp4','.webm','.zip','.pdf'}
+          changed = []
+          for p in sorted(dst.rglob('*')):
+              if not p.is_file() or p.suffix.lower() in BIN:
+                  continue
+              try:
+                  text = p.read_text(encoding='utf-8')
+              except (UnicodeDecodeError, ValueError):
+                  continue
+              rel = p.relative_to(dst).as_posix()
+              pairs = BUNDLE if (rel.startswith('app/_expo/') or rel == 'app/metadata.json') else FULL
+              new = apply(text, pairs)
+              if p.name == 'sitemap.xml':
+                  new = re.sub(r'<lastmod>[^<]+</lastmod>', '<lastmod>2026-12-12</lastmod>', new)
+              if new != text:
+                  p.write_text(new, encoding='utf-8')
+                  changed.append(rel)
+          print('Rebranded files:', len(changed))
+          for rel in changed:
+              print('  ', rel)
+          # Root README mentions the site folder
+          readme = pathlib.Path('README.md')
+          if readme.exists():
+              t = readme.read_text(encoding='utf-8')
+              n = apply(t, FULL)
+              if n != t:
+                  readme.write_text(n, encoding='utf-8')
+                  print('README.md updated')
+          # Sanity checks before touching the old tree
+          index = (dst / 'index.html').read_text(encoding='utf-8')
+          assert 'Zaurvima' in index and 'zarnilo' not in index.lower(), 'website index not fully rebranded'
+          assert (dst / 'app' / 'index.html').exists(), 'app index missing'
+          assert (dst / 'sitemap.xml').exists(), 'sitemap missing'
+          assert 'zaurvima' in (dst / 'sitemap.xml').read_text(encoding='utf-8')
+          # Preserve Google verification file(s) and note old HTML pages
+          google_files = {p.name: p.read_bytes() for p in src.glob('google*.html')}
+          html_rels = [p.relative_to(src) for p in src.rglob('*.html') if not p.name.startswith('google')]
+          sitemap_copy = (dst / 'sitemap.xml').read_bytes()
+          shutil.rmtree(src)
+          src.mkdir()
+          for name, data in google_files.items():
+              (src / name).write_bytes(data)
+          (src / 'sitemap.xml').write_bytes(sitemap_copy)
+          BASE = 'https://ahmadmac0037-web.github.io/zaurvima/'
+          for rel in html_rels:
+              rel_posix = rel.as_posix()
+              if rel_posix == 'index.html':
+                  target = BASE
+              elif rel_posix.endswith('/index.html'):
+                  target = BASE + rel_posix[:-len('index.html')]
+              else:
+                  target = BASE + rel_posix
+              stub = ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+                      '<title>Zaurvima</title>\n'
+                      f'<link rel="canonical" href="{target}">\n'
+                      f'<meta http-equiv="refresh" content="0; url={target}">\n'
+                      '<meta name="robots" content="noindex">\n'
+                      f'<script>location.replace({target!r} + location.search + location.hash);</script>\n'
+                      '</head>\n<body>\n'
+                      f'<p>Zarnilo is now Zaurvima. Continue to <a href="{target}">{target}</a>.</p>\n'
+                      '</body>\n</html>\n')
+              out = src / rel
+              out.parent.mkdir(parents=True, exist_ok=True)
+              out.write_text(stub, encoding='utf-8')
+              print('Redirect stub:', rel_posix, '->', target)
+          print('Migration script finished OK')
+          PY
+      - name: Commit and push the migration
+        run: |
+          rm .github/workflows/zaurvima-migration.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --stat | tail -5
+          git commit -m "Migrate Zarnilo to Zaurvima: website + app rebrand, old zarnilo paths redirect"
+          git push
