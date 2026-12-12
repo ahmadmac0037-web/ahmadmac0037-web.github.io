@@ -1,7 +1,7 @@
 /*
- * Zarnilo service worker — installable web app shell.
+ * Zaurvima service worker — installable web app shell.
  *
- * Owner order (2026-12-12): people download/use Zarnilo from the web
+ * Owner order (2026-12-12): people download/use Zaurvima from the web
  * (Chrome on desktop + mobile) until store release. This worker makes
  * the Expo web export installable and fast on repeat visits.
  *
@@ -25,8 +25,8 @@
 var BUILD_ID = 'b60693a48247';
 var PRECACHE_JSON = '["./","./offline.html","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png","./expo/static/js/web/index-2eee5e5d2eacc956735d8bbbf44bd65e.js","./favicon.ico"]';
 
-var SHELL_CACHE = 'zarnilo-shell-' + BUILD_ID;
-var RUNTIME_CACHE = 'zarnilo-runtime-' + BUILD_ID;
+var SHELL_CACHE = 'zaurvima-shell-' + BUILD_ID;
+var RUNTIME_CACHE = 'zaurvima-runtime-' + BUILD_ID;
 
 /* Files precached at install so the installed app opens offline.
  * The build script replaces this with the real shell list (index,
@@ -77,7 +77,7 @@ self.addEventListener('activate', function (event) {
                * *.github.io user site) other apps' caches are not
                * ours to delete. */
               return (
-                key.indexOf('zarnilo-') === 0 &&
+                key.indexOf('zaurvima-') === 0 &&
                 key !== SHELL_CACHE &&
                 key !== RUNTIME_CACHE
               );

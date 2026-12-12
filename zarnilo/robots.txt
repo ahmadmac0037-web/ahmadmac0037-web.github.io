@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /zarnilo/
-Disallow: /zarnilo/app/
-Sitemap: https://ahmadmac0037-web.github.io/zarnilo/sitemap.xml

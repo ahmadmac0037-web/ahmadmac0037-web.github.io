@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#160B33" />
+    <title>Zaurvima — you're offline</title>
+    <style>
+      * { box-sizing: border-box; }
+      html, body { height: 100%; margin: 0; }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background: #160B33;
+        color: #ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        text-align: center;
+      }
+      .card { max-width: 360px; }
+      .mark {
+        width: 84px; height: 84px; margin: 0 auto 20px;
+        border-radius: 22px; background: rgba(255,255,255,0.16);
+        display: flex; align-items: center; justify-content: center;
+        font-size: 48px; font-weight: 800;
+      }
+      h1 { font-size: 22px; margin: 0 0 10px; }
+      p { font-size: 15px; line-height: 1.55; margin: 0 0 8px; color: rgba(255,255,255,0.92); }
+      button {
+        margin-top: 18px; border: 0; cursor: pointer;
+        background: #ffffff; color: #5b4bd6;
+        font-size: 16px; font-weight: 700;
+        padding: 13px 34px; border-radius: 999px;
+      }
+      button:active { transform: scale(0.98); }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="mark" aria-hidden="true">Z</div>
+      <h1>You're offline</h1>
+      <p>Zaurvima needs an internet connection for live rooms, messages and your wallet.</p>
+      <p>Nothing is lost — your account, Coins and Points are safe on the server. We never show old balances offline.</p>
+      <button type="button" onclick="window.location.reload()">Try again</button>
+    </main>
+    <script>
+      // Come back automatically the moment the connection returns.
+      window.addEventListener('online', function () { window.location.reload(); });
+    </script>
+  </body>
+</html>

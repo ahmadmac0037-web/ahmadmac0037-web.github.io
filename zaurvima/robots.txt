@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /zaurvima/
+Disallow: /zaurvima/app/
+Sitemap: https://ahmadmac0037-web.github.io/zaurvima/sitemap.xml
