@@ -22,8 +22,8 @@
  */
 'use strict';
 
-var BUILD_ID = '1a477d85d6d5';
-var PRECACHE_JSON = '["./","./offline.html","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png","./_expo/static/js/web/index-8dc95487e95fc92fe6c4e9e817da074a.js","./favicon.ico"]';
+var BUILD_ID = 'ced8ab96fb30';
+var PRECACHE_JSON = '["./","./offline.html","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png","./expo/static/js/web/index-8a5cdb97d8cad79239a6893ee8db5557.js","./favicon.ico"]';
 
 var SHELL_CACHE = 'zarnilo-shell-' + BUILD_ID;
 var RUNTIME_CACHE = 'zarnilo-runtime-' + BUILD_ID;
@@ -113,7 +113,7 @@ function isCacheableStatic(url) {
    * the cache name. Everything else same-origin (any future /api/
    * route, auth callbacks, webhooks) is NOT cached. */
   var path = url.pathname;
-  if (path.indexOf('/_expo/') !== -1) return true;
+  if (path.indexOf('/expo/') !== -1) return true;
   if (path.indexOf('/assets/') !== -1) return true;
   if (path.indexOf('/icons/') !== -1) return true;
   return /\.(?:png|jpe?g|webp|gif|svg|ico|woff2?|ttf|otf|mp3|wav)$/i.test(path);
