@@ -22,8 +22,8 @@
  */
 'use strict';
 
-var BUILD_ID = 'ced8ab96fb30';
-var PRECACHE_JSON = '["./","./offline.html","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png","./expo/static/js/web/index-8a5cdb97d8cad79239a6893ee8db5557.js","./favicon.ico"]';
+var BUILD_ID = 'b60693a48247';
+var PRECACHE_JSON = '["./","./offline.html","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png","./expo/static/js/web/index-2eee5e5d2eacc956735d8bbbf44bd65e.js","./favicon.ico"]';
 
 var SHELL_CACHE = 'zarnilo-shell-' + BUILD_ID;
 var RUNTIME_CACHE = 'zarnilo-runtime-' + BUILD_ID;
