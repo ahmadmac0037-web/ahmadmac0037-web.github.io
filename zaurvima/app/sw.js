@@ -22,8 +22,8 @@
  */
 'use strict';
 
-var BUILD_ID = 'b87b85ca4c4f';
-var PRECACHE_JSON = '["./","./offline.html","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png","./expo/static/js/web/index-3652a6eab981c7f4440b63d0ac643a85.js","./favicon.ico"]';
+var BUILD_ID = '348b5c4bba83';
+var PRECACHE_JSON = '["./","./offline.html","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png","./expo/static/js/web/index-b5b1fc7608cf20baed98a9d4b4313d88.js","./expo/static/js/web/index-c71a1828eca82c159c663d4a4ae8aad2.js","./favicon.ico"]';
 
 var SHELL_CACHE = 'zaurvima-shell-' + BUILD_ID;
 var RUNTIME_CACHE = 'zaurvima-runtime-' + BUILD_ID;
