@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
-  "versionCode": 2,
+  "version": "1.0.2",
+  "versionCode": 3,
   "minVersion": "1.0.0",
   "apkUrl": "https://github.com/ahmadmac0037-web/ahmadmac0037-web.github.io/releases/latest/download/zaurvima.apk",
-  "notes": "In-app update is here — smoother Live and Party, Daily Tasks, profile photo and many fixes.",
+  "notes": "Smoother and more reliable — latest fixes and improvements.",
   "releasedAt": "2026-12-13"
 }
