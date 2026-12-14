@@ -1,8 +1,8 @@
 {
-  "version": "1.0.4",
-  "versionCode": 5,
-  "minVersion": "1.0.4",
+  "version": "1.0.5",
+  "versionCode": 6,
+  "minVersion": "1.0.5",
   "apkUrl": "https://github.com/ahmadmac0037-web/ahmadmac0037-web.github.io/releases/latest/download/zaurvima.apk",
-  "notes": "Smoother and more reliable \u2014 latest fixes and improvements.",
+  "notes": "Smoother and more reliable — latest fixes and improvements.",
   "releasedAt": "2026-12-14"
 }
