@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "versionCode": 11,
-  "minVersion": "1.1.0",
+  "version": "1.1.1",
+  "versionCode": 12,
+  "minVersion": "1.1.1",
   "apkUrl": "https://github.com/ahmadmac0037-web/ahmadmac0037-web.github.io/releases/latest/download/zaurvima.apk",
-  "notes": "Live, Party, Store and money fixes — room chat, seats, moderation, safer coin buy and withdraw.",
+  "notes": "Face verification blink fix and website improvements.",
   "releasedAt": "2026-12-16"
 }
