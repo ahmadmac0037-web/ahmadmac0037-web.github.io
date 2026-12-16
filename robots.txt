@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /zaurvima/app/
 
 Sitemap: https://ahmadmac0037-web.github.io/drelvox/sitemap.xml
+Sitemap: https://ahmadmac0037-web.github.io/zaurvima/sitemap.xml
