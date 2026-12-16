@@ -1,8 +1,8 @@
 {
-  "version": "1.1.1",
-  "versionCode": 12,
-  "minVersion": "1.1.1",
+  "version": "1.1.2",
+  "versionCode": 13,
+  "minVersion": "1.1.2",
   "apkUrl": "https://github.com/ahmadmac0037-web/ahmadmac0037-web.github.io/releases/latest/download/zaurvima.apk",
-  "notes": "Face verification blink fix and website improvements.",
+  "notes": "Silent face verification and mic on/off fix.",
   "releasedAt": "2026-12-16"
 }
