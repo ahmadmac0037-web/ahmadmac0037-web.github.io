@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ahmadmac0037-web.github.io/zaurvima/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://ahmadmac0037-web.github.io/zaurvima/</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><image:image><image:loc>https://ahmadmac0037-web.github.io/zaurvima/assets/og-option-1-hosts-brand-v3.jpg</image:loc><image:title>Zaurvima live streaming and voice party app</image:title></image:image></url>
+  <url><loc>https://ahmadmac0037-web.github.io/zaurvima/download.html</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://ahmadmac0037-web.github.io/zaurvima/live-streaming-app.html</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://ahmadmac0037-web.github.io/zaurvima/voice-party-app.html</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://ahmadmac0037-web.github.io/zaurvima/earn-withdraw.html</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://ahmadmac0037-web.github.io/zaurvima/legal/privacy.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://ahmadmac0037-web.github.io/zaurvima/legal/terms.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://ahmadmac0037-web.github.io/zaurvima/legal/account-deletion.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
 </urlset>
