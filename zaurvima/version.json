@@ -1,8 +1,8 @@
 {
-  "version": "1.1.4",
-  "versionCode": 15,
-  "minVersion": "1.1.4",
+  "version": "1.1.5",
+  "versionCode": 16,
+  "minVersion": "1.1.5",
   "apkUrl": "https://github.com/ahmadmac0037-web/ahmadmac0037-web.github.io/releases/latest/download/zaurvima.apk",
-  "notes": "Face verification is now quick: look at the camera, turn your head a little, look back. No close-your-eyes step.",
+  "notes": "Face verification is easier: look at the camera, turn your head a little, done. The face check load error is fixed.",
   "releasedAt": "2026-12-18"
 }
