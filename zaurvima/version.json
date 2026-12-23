@@ -1,8 +1,8 @@
 {
-  "version": "1.2.1",
-  "versionCode": 18,
-  "minVersion": "1.2.1",
+  "version": "1.2.2",
+  "versionCode": 19,
+  "minVersion": "1.2.2",
   "apkUrl": "https://github.com/ahmadmac0037-web/ahmadmac0037-web.github.io/releases/latest/download/zaurvima.apk",
-  "notes": "Face verification fix with red/blue/green oval, photo upload fix, party guest mic fix and full app audit fixes",
-  "releasedAt": "2026-12-23"
+  "notes": "Black camera fix, real beauty effects, Go Live camera preview, gallery cover check in app, every option checked and fixed",
+  "releasedAt": "2026-12-24"
 }
