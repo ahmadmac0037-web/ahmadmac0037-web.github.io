@@ -1,8 +1,8 @@
 {
-  "version": "1.2.2",
-  "versionCode": 19,
-  "minVersion": "1.2.2",
+  "version": "1.2.3",
+  "versionCode": 20,
+  "minVersion": "1.2.3",
   "apkUrl": "https://github.com/ahmadmac0037-web/ahmadmac0037-web.github.io/releases/latest/download/zaurvima.apk",
-  "notes": "Black camera fix, real beauty effects, Go Live camera preview, gallery cover check in app, every option checked and fixed",
+  "notes": "Camera quality fix, natural beauty, sharper preview and live stream",
   "releasedAt": "2026-12-24"
 }
