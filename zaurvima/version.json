@@ -1,8 +1,8 @@
 {
-  "version": "1.2.3",
-  "versionCode": 20,
-  "minVersion": "1.2.3",
+  "version": "1.2.4",
+  "versionCode": 21,
+  "minVersion": "1.2.4",
   "apkUrl": "https://github.com/ahmadmac0037-web/ahmadmac0037-web.github.io/releases/latest/download/zaurvima.apk",
-  "notes": "Camera quality fix, natural beauty, sharper preview and live stream",
-  "releasedAt": "2026-12-24"
+  "notes": "Profile refresh from server on boot, country flag fix",
+  "releasedAt": "2026-12-25"
 }
