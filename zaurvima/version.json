@@ -1,10 +1,10 @@
 {
-  "version": "1.2.8",
-  "versionCode": 25,
-  "minVersion": "1.2.8",
+  "version": "1.2.9",
+  "versionCode": 26,
+  "minVersion": "1.2.9",
   "apkUrl": "https://github.com/ahmadmac0037-web/ahmadmac0037-web.github.io/releases/latest/download/zaurvima.apk",
-  "apkSize": 124076680,
-  "apkSha256": "b0e446409bee89a1479af151b71caddbd7a1899eaa6cc796f5bc13b59add8bfe",
-  "notes": "In-app update only",
+  "apkSize": 124076572,
+  "apkSha256": "4dfbcb76acabeecb1992b7a0601249a5e6f23bbf070bf5484ce43b058917bd6b",
+  "notes": "Beauty redo, no blur",
   "releasedAt": "2026-12-25"
 }
