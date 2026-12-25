@@ -1,8 +1,8 @@
 {
-  "version": "1.2.4",
-  "versionCode": 21,
-  "minVersion": "1.2.4",
+  "version": "1.2.6",
+  "versionCode": 23,
+  "minVersion": "1.2.6",
   "apkUrl": "https://github.com/ahmadmac0037-web/ahmadmac0037-web.github.io/releases/latest/download/zaurvima.apk",
-  "notes": "Profile refresh from server on boot, country flag fix",
+  "notes": "Admin manage, party/live voice, beauty, forgot password code",
   "releasedAt": "2026-12-25"
 }
