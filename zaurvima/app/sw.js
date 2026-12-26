@@ -22,7 +22,7 @@
  */
 'use strict';
 
-var BUILD_ID = '__BUILD_ID__';
+var BUILD_ID = '20261226-assetbase-fix';
 var PRECACHE_JSON = '__PRECACHE_JSON__';
 
 var SHELL_CACHE = 'zaurvima-shell-' + BUILD_ID;
